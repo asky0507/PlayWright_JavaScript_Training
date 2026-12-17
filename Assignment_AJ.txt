@@ -81,3 +81,18 @@ console.log(x, y);
 9.console.log(10 > 5 && 20 < 30);
 
 10.console.log(null || undefined || "Playwright");
+==================================
+Assignments from 11/27 and Nov 28 Class
+Problem 1 — UI Price and Quantity
+A product page returns the following values as strings:
+let price = "500";
+let quantity = "3";
+total = price*quantity;
+console.log("Total Price: "+total);
+Calculate the total price.
+
+Expected Output:
+1500
+
+
+
